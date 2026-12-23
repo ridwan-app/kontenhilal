@@ -1,0 +1,6 @@
+{
+  "name": "NaskahReels Studio",
+  "description": "Studio pembuat video kisah dan hadits vertikal 9:16 otomatis untuk Facebook Reels dan YouTube Shorts. Cukup unggah video latar, AI menyusun naskah, caption, dan ekspor video siap unggah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
